@@ -1,0 +1,35 @@
+#Resources
+
+## Architecture
+- [datchley: React/Redux Style Guide](https://gist.github.com/datchley/4e0d05c526d532d1b05bf9b48b174faf)
+- [ghengeveld: React / Redux Style Guide](https://github.com/ghengeveld/react-redux-styleguide)
+- [Modular Redux StyleGuide](https://github.com/ShMcK/modular-redux-style-guide)
+- [How to better organize your React applications?](https://medium.com/@alexmngn/how-to-better-organize-your-react-applications-2fd3ea1920f1)
+- [Structuring React and Redux Applications](https://medium.com/front-end-hacking/structuring-react-and-redux-applications-255361d24f84)
+- [A Better File Structure For React/Redux Applications](https://marmelab.com/blog/2015/12/17/react-directory-structure.html)
+- [Three Rules For Structuring (Redux) Applications](https://jaysoo.ca/2016/02/28/organizing-redux-application/)
+- [How To Scale React Applications](https://www.smashingmagazine.com/2016/09/how-to-scale-react-applications/)
+- [goopscoop/ga-react-tutorial](https://github.com/goopscoop/ga-react-tutorial)
+- [erikras/react-redux-universal-hot-example](https://github.com/erikras/react-redux-universal-hot-example)
+- [Organizing Large React Applications](http://engineering.kapost.com/2016/01/organizing-large-react-applications/)
+- [Redux FAQ: Code Structure](https://redux.js.org/docs/faq/CodeStructure.html)
+- [Folder structure, modules/ducks, best practices](https://github.com/erikras/react-redux-universal-hot-example/issues/169)
+- [Scaling your Redux App with ducks](https://medium.freecodecamp.org/scaling-your-redux-app-with-ducks-6115955638be)
+- [JavaScript Standard Style ](https://github.com/standard/standard)
+
+## Testing
+- [Writing Tests](https://github.com/reactjs/redux/blob/master/docs/recipes/WritingTests.md)
+- [TESTING IN REACT-REDUX](http://mikeysax.com/blog-2016-6-23-testing-react-redux.html)
+- [Deliberate Practice: What I learned from reading redux-mock-store](https://codeburst.io/deliberate-practice-what-i-learned-from-reading-redux-mock-store-8d2d79a4b24d)
+- [Flawless React/Redux testing with the Jest framework part 1](https://www.netguru.co/tips/flawless-react/redux-testing-with-the-jest-framework-part-1)
+- [How to Unit Test React Redux Components](https://ericnish.io/blog/how-to-unit-test-react-redux-components/)
+- [Unit Testing a Redux App](https://www.codementor.io/mz026/unit-testing-a-redux-app-9wzb5uwlq)
+- [redux-mock-store](http://arnaudbenard.com/redux-mock-store/)
+- [Test Driving a change to a React-Redux application — Step By Step](https://medium.com/@kensodev/test-driving-a-change-to-a-react-redux-application-step-by-step-6c8856e7644c)
+- [React/Redux Testing](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)
+
+## Routers
+- [REACT TRAINING / REACT ROUTER](https://reacttraining.com/react-router/web/guides/testing)
+
+## Auth
+- [JWT Authentication with React + Redux](http://www.thegreatcodeadventure.com/jwt-authentication-with-react-redux/)
