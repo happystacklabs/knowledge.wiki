@@ -1,4 +1,4 @@
-#Resources
+# Resources
 
 ## Architecture
 - [datchley: React/Redux Style Guide](https://gist.github.com/datchley/4e0d05c526d532d1b05bf9b48b174faf)
