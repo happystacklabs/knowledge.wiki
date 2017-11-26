@@ -40,3 +40,4 @@
 - [Block, Element, Modifying Your JavaScript Components](https://medium.com/seek-blog/block-element-modifying-your-javascript-components-d7f99fcab52b)
 - [BEM](http://getbem.com/)
 - [react-scripts-cssmodules ](https://www.npmjs.com/package/react-scripts-cssmodules)
+- [Add support for CSS Modules with explicit filename - [name].module.css ](https://github.com/facebookincubator/create-react-app/pull/2285)
