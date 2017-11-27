@@ -44,6 +44,7 @@
 - [How to Use CSS Modules with Create React App](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2)
 - [CSS Modules with React: The Complete Guide](https://blog.yipl.com.np/css-modules-with-react-the-complete-guide-a98737f79c7c)
 - [Mocking CSS Modules ](https://facebook.github.io/jest/docs/en/webpack.html#content)
+- [React Components & B.E.M.](https://medium.com/@GarrettLevine/react-components-b-e-m-168f199f35b)
 
 ## Library
 - [Best way to create npm packages with create-react-app](https://medium.com/@lokhmakov/best-way-to-create-npm-packages-with-create-react-app-b24dd449c354)
