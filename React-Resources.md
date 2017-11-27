@@ -41,3 +41,6 @@
 - [BEM](http://getbem.com/)
 - [react-scripts-cssmodules ](https://www.npmjs.com/package/react-scripts-cssmodules)
 - [Add support for CSS Modules with explicit filename - [name].module.css ](https://github.com/facebookincubator/create-react-app/pull/2285)
+- [How to Use CSS Modules with Create React App](https://medium.com/nulogy/how-to-use-css-modules-with-create-react-app-9e44bec2b5c2)
+- [CSS Modules with React: The Complete Guide](https://blog.yipl.com.np/css-modules-with-react-the-complete-guide-a98737f79c7c)
+- [Mocking CSS Modules ](https://facebook.github.io/jest/docs/en/webpack.html#content)
