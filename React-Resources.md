@@ -54,3 +54,6 @@
 - [Should you store your form state in Redux?](https://goshakkk.name/should-i-put-form-state-into-redux/)
 - [The boring React Redux forms](https://medium.com/@steida/the-boring-react-redux-forms-a15ee8a6b52b)
 - [validator](https://github.com/chriso/validator.js)
+
+## Misc
+- [Handling State in React: Four Immutable Approaches to Consider](https://medium.freecodecamp.org/handling-state-in-react-four-immutable-approaches-to-consider-d1f5c00249d5)
