@@ -49,3 +49,8 @@
 ## Library
 - [Best way to create npm packages with create-react-app](https://medium.com/@lokhmakov/best-way-to-create-npm-packages-with-create-react-app-b24dd449c354)
 - [Adventures in creating a React component library with Create React App and TypeScript](https://medium.com/@stokedbits/adventures-in-creating-a-react-component-library-with-create-react-app-and-typescript-26d1116a7d87)
+
+## Form
+- [Should you store your form state in Redux?](https://goshakkk.name/should-i-put-form-state-into-redux/)
+- [The boring React Redux forms](https://medium.com/@steida/the-boring-react-redux-forms-a15ee8a6b52b)
+- [validator](https://github.com/chriso/validator.js)
