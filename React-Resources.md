@@ -28,6 +28,10 @@
 - [Test Driving a change to a React-Redux application — Step By Step](https://medium.com/@kensodev/test-driving-a-change-to-a-react-redux-application-step-by-step-6c8856e7644c)
 - [React/Redux Testing](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)
 - [A Jest mock for superagent. Place in your __mocks__ directory.](https://gist.github.com/charleskorn/1d8a3d728b32f1f75768)
+- [Testing async redux actions with Jest](https://medium.com/@netxm/test-async-redux-actions-jest-e703add2cf91)
+- [Write and test Redux async action-creators faster](https://medium.com/the-andela-way/async-actions-and-tests-with-redux-promise-middleware-3b6bda8aa83d)
+- [Async Actions](https://redux.js.org/docs/advanced/AsyncActions.html)
+- [Moxios](https://github.com/axios/moxios)
 
 ## Routers
 - [REACT TRAINING / REACT ROUTER](https://reacttraining.com/react-router/web/guides/testing)
@@ -58,3 +62,4 @@
 
 ## Misc
 - [Handling State in React: Four Immutable Approaches to Consider](https://medium.freecodecamp.org/handling-state-in-react-four-immutable-approaches-to-consider-d1f5c00249d5)
+- [gaearon/redux-thunk](https://github.com/gaearon/redux-thunk)
