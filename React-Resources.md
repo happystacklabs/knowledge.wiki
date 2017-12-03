@@ -27,6 +27,7 @@
 - [redux-mock-store](http://arnaudbenard.com/redux-mock-store/)
 - [Test Driving a change to a React-Redux application — Step By Step](https://medium.com/@kensodev/test-driving-a-change-to-a-react-redux-application-step-by-step-6c8856e7644c)
 - [React/Redux Testing](https://github.com/markerikson/react-redux-links/blob/master/react-redux-testing.md)
+- [A Jest mock for superagent. Place in your __mocks__ directory.](https://gist.github.com/charleskorn/1d8a3d728b32f1f75768)
 
 ## Routers
 - [REACT TRAINING / REACT ROUTER](https://reacttraining.com/react-router/web/guides/testing)
