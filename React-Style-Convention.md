@@ -1,5 +1,5 @@
 # Happystack React Style Conventions
-Based on AirBnb
+The approach used at Happystack based on AirBnb best practises.
 
 ## Table of Contents
 
@@ -130,7 +130,29 @@ Use a ref callback.
 />
 ```
 
-### ESLint Rules
+### Parentheses
+JSX tags must be wrap in parentheses when their length is more than one line.
+``` javascript
+render() {
+  return (
+    <Article>
+      <Text />
+    </Article>
+  );
+}
+```
+
+### Tags
+Self-close a tag if it doesn't have any children.
+``` javascript
+// bad
+<Article></Article>
+
+// good
+<Article />
+```
+
+## ESLint Rules
 * [react/no-multi-comp](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-multi-comp.md#ignorestateless)
 * [react/jsx-pascal-case](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-pascal-case.md)
 * [react/jsx-closing-bracket-location](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-closing-bracket-location.md)
@@ -142,3 +164,6 @@ Use a ref callback.
 * [react/jsx-tag-spacing](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-tag-spacing.md)
 * [react/jsx-curly-spacing](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-curly-spacing.md)
 * [react/jsx-boolean-value](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-boolean-value.md)
+* [react/no-string-refs](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-string-refs.md)
+* [react/jsx-wrap-multilines](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-wrap-multilines.md)
+* [react/self-closing-comp](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/self-closing-comp.md)
