@@ -15,7 +15,7 @@ class Foo extends React.Component {
 
 Without internal state, refs or methods:
 ``` javascript
-function Foo({ bar }) {
+function Foo(bar) {
   return <div>{bar}</div>;
 }
 ```
