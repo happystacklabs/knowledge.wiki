@@ -13,9 +13,36 @@ class Foo extends React.Component {
 }
 ```
 
-Without internal state or refs:
+Without internal state, refs or methods:
 ``` javascript
 function Foo({ bar }) {
   return <div>{bar}</div>;
 }
+```
+
+### Define propTypes and defaultProps
+Always define the propTypes and defaultProps only if applicable this way.
+``` javascript
+import React from 'react';
+import PropTypes from 'prop-types';
+
+const propTypes = {
+  text: PropTypes.string,
+};
+
+const defaultProps = {
+  text: 'Foo Bar',
+};
+
+class Foo extends React.Component {
+  //..
+  render() {
+    return {this.props.text};
+  }
+}
+
+Foo.propTypes = propTypes;
+Foo.defaultProps = defaultProps;
+
+export default Foo;
 ```
