@@ -1,4 +1,5 @@
-# React Style Convention
+# Happystack React Style Conventions
+Based on AirBnb
 
 ## Table of Contents
 
@@ -50,6 +51,8 @@ export default Foo;
 ### Naming
 * **Filename:** PascalCase should be used to name files. `Ex: FooBar.jsx`
 
+* **Props:** Use camelCase for props name. `Ex: <Article textAlign="center" />`
+
 * **Reference:** Use PascalCase for components and camelCase for their instances. 
 ``` javascript
 const fooBar = <FooBar/>;
@@ -100,6 +103,33 @@ Dont add spacing inside curly braces
 <Article title={this.foo} />
 ```
 
+### Props
+
+* Omit the value of the prop with true bool.
+``` javascript
+// bad
+<Article active={true} />
+
+// good
+<Article active />
+```
+
+* Always include an `alt` prop to an `img` tag.
+
+### Refs
+Use a ref callback.
+``` javascript
+// bad
+<Article
+  ref="myRef"
+/>
+
+// good
+<Article
+  ref={(ref) => { this.myRef = ref; }}
+/>
+```
+
 ### ESLint Rules
 * [react/no-multi-comp](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/no-multi-comp.md#ignorestateless)
 * [react/jsx-pascal-case](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-pascal-case.md)
@@ -111,3 +141,4 @@ Dont add spacing inside curly braces
 * [no-multi-spaces](https://eslint.org/docs/rules/no-multi-spaces)
 * [react/jsx-tag-spacing](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-tag-spacing.md)
 * [react/jsx-curly-spacing](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-curly-spacing.md)
+* [react/jsx-boolean-value](https://github.com/yannickcr/eslint-plugin-react/blob/master/docs/rules/jsx-boolean-value.md)
