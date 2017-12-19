@@ -63,3 +63,4 @@
 ## Misc
 - [Handling State in React: Four Immutable Approaches to Consider](https://medium.freecodecamp.org/handling-state-in-react-four-immutable-approaches-to-consider-d1f5c00249d5)
 - [gaearon/redux-thunk](https://github.com/gaearon/redux-thunk)
+- [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/tree/master/react)
