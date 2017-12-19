@@ -2,8 +2,19 @@
 The approach used at Happystack based on AirBnb best practises.
 
 ## Table of Contents
+1. [Class VS Stateless](#class-vs-stateless)
+2. [Define propTypes and defaultProps](#define-proptypes-and-defaultprops)
+3. [Naming](#naming)
+4. [Indentation](#indentation)
+5. [Quotes](#quotes)
+6. [Spacing](#spacing)
+7. [Props](#props)
+8. [Refs](#refs)
+9. [Parentheses](#parentheses)
+10. [Tags](#tags)
+11. [ESLint Rules](#eslint-rules)
 
-### Class VS Stateless
+## Class VS Stateless
 With internal state or refs:
 ``` javascript
 class Foo extends React.Component {
@@ -21,7 +32,7 @@ function Foo(bar) {
 }
 ```
 
-### Define propTypes and defaultProps
+## Define propTypes and defaultProps
 Always define the propTypes and defaultProps only if applicable this way.
 ``` javascript
 import React from 'react';
@@ -48,7 +59,7 @@ Foo.defaultProps = defaultProps;
 export default Foo;
 ```
 
-### Naming
+## Naming
 * **Filename:** PascalCase should be used to name files. `Ex: FooBar.jsx`
 
 * **Props:** Use camelCase for props name. `Ex: <Article textAlign="center" />`
@@ -58,7 +69,7 @@ export default Foo;
 const fooBar = <FooBar/>;
 ```
 
-### Indentation
+## Indentation
 You should follow theses rules for JSX alignment:
 ``` javascript
 <Article
@@ -78,7 +89,7 @@ You should follow theses rules for JSX alignment:
 </Article>
 ```
 
-### Quotes
+## Quotes
 Use single quotes `''` for regular javascript and double quotes `""` for JSX attributes.
 ``` javascript
 <Article title="Foo" />
@@ -87,7 +98,7 @@ Use single quotes `''` for regular javascript and double quotes `""` for JSX att
 <Article style={{ top: '10px' }} />
 ```
 
-### Spacing
+## Spacing
 Allow one space for self closing tags
 ``` javascript
 <Article />
@@ -103,8 +114,7 @@ Dont add spacing inside curly braces
 <Article title={this.foo} />
 ```
 
-### Props
-
+## Props
 * Omit the value of the prop with true bool.
 ``` javascript
 // bad
@@ -113,10 +123,9 @@ Dont add spacing inside curly braces
 // good
 <Article active />
 ```
-
 * Always include an `alt` prop to an `img` tag.
 
-### Refs
+## Refs
 Use a ref callback.
 ``` javascript
 // bad
@@ -130,7 +139,7 @@ Use a ref callback.
 />
 ```
 
-### Parentheses
+## Parentheses
 JSX tags must be wrap in parentheses when their length is more than one line.
 ``` javascript
 render() {
@@ -142,7 +151,7 @@ render() {
 }
 ```
 
-### Tags
+## Tags
 Self-close a tag if it doesn't have any children.
 ``` javascript
 // bad
